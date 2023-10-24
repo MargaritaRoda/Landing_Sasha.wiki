@@ -1,0 +1,1 @@
+![Methods_Page](https://github.com/MargaritaRoda/Landing_Sasha/raw/main/blob/MethodsPage.png)
