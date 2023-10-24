@@ -1,0 +1,1 @@
+It's possible to switch language of content. Articles have short and full text
