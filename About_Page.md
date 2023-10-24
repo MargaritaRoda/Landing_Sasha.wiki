@@ -1,0 +1,1 @@
+![About_Page](https://github.com/MargaritaRoda/Landing_Sasha/raw/main/blob/AboutPage.png)
